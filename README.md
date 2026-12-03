@@ -6,9 +6,8 @@ T8工具箱是一款面向 Windows 10 / 11 64 位系统的桌面工具，集成�
 
 当前版本：**v2.4.1** · 原名：T8文档盒子 / TransMark Box
 
-[官方网站](https://t8.biz/) · [下载 Windows 版](https://t8.biz/toolkit/#download) · [产品说明](https://t8.biz/toolkit/) · [第三方组件与来源](https://t8.biz/toolkit/components.html)
+[官方网站](https://t8.biz/) · [下载 Windows 版](https://t8.biz/toolkit/#download) · [产品说明](https://t8.biz/toolkit/) ·
 
-![T8工具箱文档转换界面：将多份 PDF 逐页导出为 PNG 图片](docs/images/pdf-to-images.webp)
 
 ## 能做什么
 
